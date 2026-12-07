@@ -1,5 +1,5 @@
 {% set name = "steampipe" %}
-{% set version = "2.5.3" %}
+{% set version = "2.5.5" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/turbot/{{ name }}/archive/v{{ version }}.tar.gz
-  sha256: 76ad372e658406ca38c2cb4bf5b2f79cf5068aaddb6a2c21d638cb8256ef16c1
+  sha256: 6c5d3b7e5b35c99d9f037cf6603048d8b5f6c31b2f7b06e31373a8659344ffdc
   patches:
     - makefile-2.3.1.patch
 
